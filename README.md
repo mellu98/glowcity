@@ -7,7 +7,7 @@ Landing page statica per GlowCity, pronta per deploy su Render come Static Site.
 - `index.html`
 - `styles.css`
 - `script.js`
-- `assets/glowcity-logo.svg`
+- `assets/glowcity-logo.png`
 - `render.yaml`
 
 ## Deploy su Render
@@ -21,3 +21,8 @@ Se colleghi il repository a Render:
 - publish directory: inclusa nel blueprint come `./`
 
 In alternativa puoi importare direttamente il blueprint dal repository.
+
+## Note asset
+
+- Il logo usato dal sito e la copia ottimizzata in `assets/glowcity-logo.png`.
+- Le immagini reference della gallery arrivano da foto Unsplash scaricate in locale per evitare dipendenze esterne in produzione.

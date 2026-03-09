@@ -547,6 +547,7 @@ section {
 }
 
 .section-grid,
+.gallery,
 .configurator,
 .steps,
 .occasion-section,
@@ -567,10 +568,51 @@ section {
 }
 
 .benefit-grid,
+.gallery-grid,
 .steps-grid,
 .occasion-grid {
   display: grid;
   gap: 1rem;
+}
+
+.gallery-grid {
+  grid-template-columns: 1.2fr 1fr 1fr;
+}
+
+.gallery-card {
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01)),
+    var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.gallery-card-featured img {
+  min-height: 420px;
+  height: 100%;
+}
+
+.gallery-copy {
+  padding: 1.35rem 1.35rem 1.5rem;
+}
+
+.gallery-copy h3 {
+  margin: 0.65rem 0 0.8rem;
+  font-size: 1.2rem;
+}
+
+.gallery-copy p:last-child {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.68;
 }
 
 .benefit-grid {
@@ -851,6 +893,7 @@ section {
   .configurator-layout,
   .materials,
   .spotlight-band,
+  .gallery-grid,
   .benefit-grid,
   .steps-grid,
   .occasion-grid {
@@ -868,6 +911,10 @@ section {
 
   .materials-panel {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery-card-featured img {
+    min-height: 320px;
   }
 }
 
